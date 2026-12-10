@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Barabari Collective — Tech Services &amp; Co-Development Studio</title>
+  <meta name="description" content="We're more than a delivery team — we're your long-term engineering partner, building ambitious software and AI together." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="The Barabari Collective Home">
+        <img src="assets/barabari-logo.png" alt="The Barabari Collective" class="brand-logo-img" />
+      </a>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li class="nav-dropdown">
+            <button class="nav-link dropdown-toggle" id="servicesDropdownBtn" aria-expanded="false" aria-haspopup="true">
+              Services <span class="chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="mega-dropdown" id="servicesDropdownMenu" role="menu" aria-label="Explore our services">
+              <div class="mega-dropdown-label">EXPLORE OUR SERVICES</div>
+              <div class="mega-dropdown-grid">
+                <a href="#services" data-service-id="branding" role="menuitem"><span class="dd-icon">◈</span> Branding</a>
+                <a href="#services" data-service-id="web-design" role="menuitem"><span class="dd-icon">◫</span> Web Design</a>
+                <a href="#services" data-service-id="web-development" role="menuitem"><span class="dd-icon">&lt;/&gt;</span> Web Development</a>
+                <a href="#services" data-service-id="mobile-app" role="menuitem"><span class="dd-icon">▯</span> Mobile App Development</a>
+                <a href="#services" data-service-id="open-source" role="menuitem"><span class="dd-icon">{ }</span> Open Source Development</a>
+                <a href="#services" data-service-id="it-consulting" role="menuitem"><span class="dd-icon">☍</span> IT Consulting</a>
+                <a href="#services" data-service-id="support" role="menuitem"><span class="dd-icon">⚙</span> Support &amp; Maintenance</a>
+                <a href="#services" data-service-id="ui-ux" role="menuitem"><span class="dd-icon">◰</span> UI/UX Design</a>
+                <a href="#services" data-service-id="custom-software" role="menuitem"><span class="dd-icon">⊞</span> Custom Software Development</a>
+                <a href="#services" data-service-id="ecommerce" role="menuitem"><span class="dd-icon">⛨</span> E-Commerce Solutions</a>
+                <a href="#services" data-service-id="cloud" role="menuitem"><span class="dd-icon">☁</span> Cloud Infrastructure</a>
+                <a href="#services" data-service-id="automation" role="menuitem"><span class="dd-icon">⇄</span> Automation &amp; Integration</a>
+                <a href="#services" data-service-id="social-media" role="menuitem"><span class="dd-icon">✦</span> Social Media &amp; Content Creation</a>
+              </div>
+              <div class="mega-dropdown-footer">
+                <a href="#services" data-filter="all">View all services <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#clients" class="nav-link">Clients</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#approach" class="nav-link">Approach</a></li>
+          <li><a href="#faq" class="nav-link">FAQs</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="btn btn-primary btn-nav js-open-project-modal">
+          Discuss a project <span aria-hidden="true">↗</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-team.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-gradient-overlay"></div>
+        <svg class="hero-hex-shape" viewBox="0 0 200 200" fill="none">
+          <polygon points="100,8 184,54 184,146 100,192 16,146 16,54" stroke="#FDCB36" stroke-opacity="0.24" stroke-width="2" />
+          <polygon points="100,28 166,64 166,136 100,172 34,136 34,64" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5" />
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            THE BARABARI COLLECTIVE
+          </p>
+
+          <h1 class="hero-title">
+            <span class="hero-line-1">Engineering <span class="hero-rotating-inline" id="rotatingCapability">AI/ML</span></span>
+            <span class="hero-line-2">Systems Built to Last</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            We're more than a delivery team — we're your long-term engineering partner, building ambitious software and AI together, standing alongside you as it grows, and turning bold ideas into lasting solutions.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-yellow js-open-project-modal">
+              Discuss your project <span aria-hidden="true">↗</span>
+            </button>
+            <a href="#services" class="btn btn-outline-white">
+              Explore services <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-glass-panel" aria-label="Studio highlights">
+          <div class="glass-badge">CO-DEVELOPMENT STUDIO</div>
+          <div class="glass-stat-row">
+            <div class="glass-stat">
+              <strong>Concept → Live</strong>
+              <span>End-to-End Delivery</span>
+            </div>
+            <div class="glass-stat">
+              <strong>Scale-Ready</strong>
+              <span>Team Absorption</span>
+            </div>
+          </div>
+          <p class="glass-note">
+            Product strategy, UI/UX, full-stack engineering, and dedicated team scaling under one roof.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Yellow Tech Stack Marquee Strip (without Microsoft) -->
+    <section class="tech-marquee-bar" aria-label="Technology capabilities">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="tech-pill">FRONT-END</span>
+          <span class="tech-pill">WEB DESIGN</span>
+          <span class="tech-pill">OPEN-SOURCE</span>
+          <span class="tech-pill">E-COMMERCE</span>
+          <span class="tech-pill">CMS</span>
+          <span class="tech-pill">PAYMENT GATEWAYS</span>
+          <span class="tech-pill">CLOUD</span>
+          <span class="tech-pill">DATABASE</span>
+          <span class="tech-pill">MOBILE</span>
+          <span class="tech-pill">APIs &amp; INTEGRATIONS</span>
+          <span class="tech-pill">CORE AI/ML</span>
+          <span class="tech-pill">SOCIAL &amp; CONTENT</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="tech-pill">FRONT-END</span>
+          <span class="tech-pill">WEB DESIGN</span>
+          <span class="tech-pill">OPEN-SOURCE</span>
+          <span class="tech-pill">E-COMMERCE</span>
+          <span class="tech-pill">CMS</span>
+          <span class="tech-pill">PAYMENT GATEWAYS</span>
+          <span class="tech-pill">CLOUD</span>
+          <span class="tech-pill">DATABASE</span>
+          <span class="tech-pill">MOBILE</span>
+          <span class="tech-pill">APIs &amp; INTEGRATIONS</span>
+          <span class="tech-pill">CORE AI/ML</span>
+          <span class="tech-pill">SOCIAL &amp; CONTENT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Previous Clients Horizontal Logo Scroller -->
+    <section class="clients-section" id="clients" aria-label="Previous clients">
+      <div class="container clients-header">
+        <p class="clients-eyebrow">TRUSTED ACROSS INDUSTRIES &amp; GROWING TEAMS</p>
+        <h2 class="clients-title">Previous Clients &amp; Partners</h2>
+      </div>
+
+      <div class="clients-marquee-wrapper">
+        <div class="clients-marquee-track">
+          <div class="clients-group">
+            <div class="client-logo-card"><img src="assets/clients/raithan.jpg" alt="Raithan" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/thenudge.png" alt="The/Nudge Institute" class="logo-tight-wide" /></div>
+            <div class="client-logo-card"><img src="assets/clients/sitara-akka.png" alt="Sitara Akka" class="logo-tight-wide" /></div>
+            <div class="client-logo-card"><img src="assets/clients/techno-group.png" alt="Techno Group of Institutions" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/safa.png" alt="Safa India" class="logo-tight-tall" /></div>
+            <div class="client-logo-card"><img src="assets/clients/iam-wellbeing.png" alt="I Am Wellbeing" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/asude.png" alt="Asude Foundation" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/umeed.png" alt="Umeed" class="logo-padded-small" /></div>
+          </div>
+          <div class="clients-group" aria-hidden="true">
+            <div class="client-logo-card"><img src="assets/clients/raithan.jpg" alt="" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/thenudge.png" alt="" class="logo-tight-wide" /></div>
+            <div class="client-logo-card"><img src="assets/clients/sitara-akka.png" alt="" class="logo-tight-wide" /></div>
+            <div class="client-logo-card"><img src="assets/clients/techno-group.png" alt="" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/safa.png" alt="" class="logo-tight-tall" /></div>
+            <div class="client-logo-card"><img src="assets/clients/iam-wellbeing.png" alt="" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/asude.png" alt="" class="logo-padded-square" /></div>
+            <div class="client-logo-card"><img src="assets/clients/umeed.png" alt="" class="logo-padded-small" /></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
+          <path d="M0,32 C320,68 720,0 1120,38 C1280,52 1380,44 1440,28 L1440,64 L0,64 Z" fill="#FFFDF4" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- All Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">OUR SERVICES</p>
+            <h2 class="section-title">End-to-End Digital, Creative &amp; Engineering Services</h2>
+            <p class="section-desc">
+              Combining strategy, design, content, and software engineering to build reliable, user-centric systems tailored to your operational workflows and long-term roadmap.
+            </p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter services">
+            <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All Services</button>
+            <button class="filter-tab" data-filter="design" role="tab" aria-selected="false">Design &amp; Content</button>
+            <button class="filter-tab" data-filter="engineering" role="tab" aria-selected="false">Web &amp; Mobile</button>
+            <button class="filter-tab" data-filter="systems" role="tab" aria-selected="false">Cloud &amp; Systems</button>
+            <button class="filter-tab" data-filter="consulting" role="tab" aria-selected="false">Consulting &amp; Support</button>
+          </div>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <article class="service-card" data-category="design" data-service="branding">
+            <div class="service-img-wrap">
+              <img src="assets/services/branding.jpg" alt="Branding and visual identity systems" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">◈</span>
+              <h3>Branding</h3>
+              <p>Distinctive visual systems that give digital products a clear identity.</p>
+              <button class="service-link js-service-detail" data-service-id="branding">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="design" data-service="web-design">
+            <div class="service-img-wrap">
+              <img src="assets/services/web-design.jpg" alt="Responsive web design" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">◫</span>
+              <h3>Web Design</h3>
+              <p>Responsive websites designed around clarity, usability, and business goals.</p>
+              <button class="service-link js-service-detail" data-service-id="web-design">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="engineering" data-service="web-development">
+            <div class="service-img-wrap">
+              <img src="assets/services/web-dev.jpg" alt="Indian web developers pair programming" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Web Development</h3>
+              <p>Fast, maintainable websites and web applications built for long-term use.</p>
+              <button class="service-link js-service-detail" data-service-id="web-development">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="engineering" data-service="mobile-app">
+            <div class="service-img-wrap">
+              <img src="assets/services/mobile-app.jpg" alt="Mobile app development" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">▯</span>
+              <h3>Mobile App Development</h3>
+              <p>Mobile products that make essential workflows available wherever users are.</p>
+              <button class="service-link js-service-detail" data-service-id="mobile-app">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="engineering" data-service="open-source">
+            <div class="service-img-wrap">
+              <img src="assets/services/open-source.jpg" alt="Open source software development" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">{ }</span>
+              <h3>Open Source Development</h3>
+              <p>Flexible open-source platforms adapted to your requirements and ownership model.</p>
+              <button class="service-link js-service-detail" data-service-id="open-source">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="consulting" data-service="it-consulting">
+            <div class="service-img-wrap">
+              <img src="assets/services/it-consulting.jpg" alt="Indian IT consultants reviewing architecture" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">☍</span>
+              <h3>IT Consulting</h3>
+              <p>Practical technical guidance for systems, architecture, and delivery decisions.</p>
+              <button class="service-link js-service-detail" data-service-id="it-consulting">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="consulting" data-service="support">
+            <div class="service-img-wrap">
+              <img src="assets/services/support.jpg" alt="Indian engineer monitoring application support dashboards" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">⚙</span>
+              <h3>Support &amp; Maintenance</h3>
+              <p>Structured support to keep websites and applications secure and dependable.</p>
+              <button class="service-link js-service-detail" data-service-id="support">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="design" data-service="ui-ux">
+            <div class="service-img-wrap">
+              <img src="assets/services/ui-ux.jpg" alt="UI and UX wireframing and design" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">◰</span>
+              <h3>UI/UX Design</h3>
+              <p>Accessible interfaces shaped around users, tasks, and product requirements.</p>
+              <button class="service-link js-service-detail" data-service-id="ui-ux">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="systems" data-service="custom-software">
+            <div class="service-img-wrap">
+              <img src="assets/services/custom-software.jpg" alt="Custom software development" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">⊞</span>
+              <h3>Custom Software Development</h3>
+              <p>Purpose-built applications that connect workflows, data, and teams.</p>
+              <button class="service-link js-service-detail" data-service-id="custom-software">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="engineering" data-service="ecommerce">
+            <div class="service-img-wrap">
+              <img src="assets/services/ecommerce.jpg" alt="E-Commerce platforms and payment integration" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">⛨</span>
+              <h3>E-Commerce Solutions</h3>
+              <p>Commerce experiences designed for customers and day-to-day operations.</p>
+              <button class="service-link js-service-detail" data-service-id="ecommerce">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="systems" data-service="cloud">
+            <div class="service-img-wrap">
+              <img src="assets/services/cloud.jpg" alt="Cloud infrastructure and DevOps" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">☁</span>
+              <h3>Cloud Infrastructure</h3>
+              <p>Cloud foundations designed for deployment, resilience, and maintainability.</p>
+              <button class="service-link js-service-detail" data-service-id="cloud">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="systems" data-service="automation">
+            <div class="service-img-wrap">
+              <img src="assets/services/automation.jpg" alt="Automation and system integration" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">⇄</span>
+              <h3>Automation &amp; Integration</h3>
+              <p>Connected processes that reduce manual handoffs between business systems.</p>
+              <button class="service-link js-service-detail" data-service-id="automation">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="service-card" data-category="design" data-service="social-media">
+            <div class="service-img-wrap">
+              <img src="assets/services/social-media.jpg" alt="Social media strategy and content creation" loading="lazy" />
+            </div>
+            <div class="service-body">
+              <span class="service-icon-badge" aria-hidden="true">✦</span>
+              <h3>Social Media &amp; Content Creation</h3>
+              <p>Storytelling, campaign visuals, and consistent digital content that builds brand trust.</p>
+              <button class="service-link js-service-detail" data-service-id="social-media">Explore service <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Trusted Across Sectors (Portfolio from Canva DAHZbCe40X4) -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">SELECTED WORK</p>
+            <h2 class="section-title">Technology Trusted Across Sectors</h2>
+            <p class="section-desc">
+              Production web platforms, offline-first mobile apps, and real-time analytics portals built for organizations operating at scale.
+            </p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by platform">
+            <button class="filter-tab work-filter-tab active" data-work-filter="all" role="tab" aria-selected="true">All Projects</button>
+            <button class="filter-tab work-filter-tab" data-work-filter="mobile" role="tab" aria-selected="false">Mobile Platforms</button>
+            <button class="filter-tab work-filter-tab" data-work-filter="web" role="tab" aria-selected="false">Web Platforms &amp; Portals</button>
+            <button class="filter-tab work-filter-tab" data-work-filter="data" role="tab" aria-selected="false">Data &amp; Analytics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-work-category="mobile data" data-project-id="thenudge-lens">
+            <div class="project-top">
+              <span class="project-type-badge">Mobile Platform</span>
+              <h3>The/Nudge L.E.N.S</h3>
+              <p>Empowering field healthcare teams with an offline-first mobile platform to run mass vision screenings, manage local eyeglass inventory, and track distribution.</p>
+            </div>
+            <div class="project-tags">
+              <span>Offline-First Sync</span>
+              <span>Inventory Tracking</span>
+              <span>Live Analytics</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="thenudge-lens">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="web data" data-project-id="asude-industryconnect">
+            <div class="project-top">
+              <span class="project-type-badge">Data &amp; Analytics Portal</span>
+              <h3>Asude — IndustryConnect.app</h3>
+              <p>Connecting hundreds of schools and students with industry mentors, site visits, and structured career pathways through a centralized matching platform.</p>
+            </div>
+            <div class="project-tags">
+              <span>Mentor Matching</span>
+              <span>Multi-School Dashboards</span>
+              <span>Learning Logs</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="asude-industryconnect">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="mobile" data-project-id="safa-ledgher">
+            <div class="project-top">
+              <span class="project-type-badge">Mobile Platform</span>
+              <h3>Safa — LedgHer</h3>
+              <p>Equipping entrepreneurs and self-help groups with a secure, multilingual digital passbook app to track micro-loans, savings, and financial transactions.</p>
+            </div>
+            <div class="project-tags">
+              <span>Digital Passbooks</span>
+              <span>Loan Tracking</span>
+              <span>Multilingual UI</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="safa-ledgher">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="mobile" data-project-id="raithan-agro">
+            <div class="project-top">
+              <span class="project-type-badge">Mobile Marketplace</span>
+              <h3>Raithan — Agro Solutions</h3>
+              <p>Bridging farmers, landowners, and equipment providers through an integrated mobile marketplace for machinery rentals and agricultural services.</p>
+            </div>
+            <div class="project-tags">
+              <span>Rental Booking</span>
+              <span>Asset Management</span>
+              <span>Local Language Search</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="raithan-agro">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="web data" data-project-id="sitara-akka">
+            <div class="project-top">
+              <span class="project-type-badge">Web Platform &amp; MIS</span>
+              <h3>Sitara Akka</h3>
+              <p>Streamlining district-level administration by enabling coordinators to monitor institution performance, track progress, and generate automated reports.</p>
+            </div>
+            <div class="project-tags">
+              <span>District-Level MIS</span>
+              <span>Automated Reports</span>
+              <span>Multi-Unit Analytics</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="sitara-akka">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="web" data-project-id="iam-wellbeing">
+            <div class="project-top">
+              <span class="project-type-badge">Web Platform</span>
+              <h3>I am Wellbeing</h3>
+              <p>Building an accessible, user-centric web platform to deliver mental health resources, structured resource hubs, and seamless session booking workflows.</p>
+            </div>
+            <div class="project-tags">
+              <span>Accessible Web</span>
+              <span>Resource Library</span>
+              <span>Booking Workflows</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="iam-wellbeing">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="web" data-project-id="umeed">
+            <div class="project-top">
+              <span class="project-type-badge">Web Portal</span>
+              <h3>Umeed</h3>
+              <p>Engaging web platform showcasing regional programs across Telangana with cohort registration workflows, career trackers, and clean storytelling layouts.</p>
+            </div>
+            <div class="project-tags">
+              <span>Program Portals</span>
+              <span>Cohort Registration</span>
+              <span>Pathway Trackers</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="umeed">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="web" data-project-id="tims">
+            <div class="project-top">
+              <span class="project-type-badge">Institutional Portal</span>
+              <h3>TIMS — Techno Group</h3>
+              <p>Designed and deployed an AICTE-approved institutional portal with high-converting admission funnels, placement hubs, and interactive program showcases.</p>
+            </div>
+            <div class="project-tags">
+              <span>Admissions Engine</span>
+              <span>Placement Gateway</span>
+              <span>Mobile-First Portal</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="tims">View Project <span aria-hidden="true">→</span></button>
+          </article>
+
+          <article class="project-card" data-work-category="web data" data-project-id="codeguru-lms">
+            <div class="project-top">
+              <span class="project-type-badge">EdTech &amp; LMS</span>
+              <h3>CodeGuru — Barabari LMS</h3>
+              <p>Engineered a responsive Learning Management System delivering outcome-driven technical training, multi-role cohort access, and real-time progress analytics.</p>
+            </div>
+            <div class="project-tags">
+              <span>Interactive LMS</span>
+              <span>Multi-Role Access</span>
+              <span>Skill Analytics</span>
+            </div>
+            <button class="service-link js-project-detail" data-project-id="codeguru-lms">View Project <span aria-hidden="true">→</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- "But what happens when your tech project ends?" Section -->
+    <section class="beyond-section" id="beyond">
+      <div class="beyond-top">
+        <div class="container">
+          <h2 class="beyond-title">But what happens when your<br />tech project ends?</h2>
+          <p class="beyond-subtitle">Do you get left stranded, or do you gain a self-sustaining solution?</p>
+        </div>
+      </div>
+
+      <div class="beyond-band beyond-band-1">
+        <div class="container beyond-band-inner beyond-band-right">
+          <p class="beyond-lead">
+            We don't just build systems and walk away. We act as your co-development studio from <strong>concept creation to deployment</strong>—giving you true strategic partnership beyond standard vendor development.
+          </p>
+          <div class="beyond-shield-wrap" aria-hidden="true">
+            <div class="beyond-shield-card">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FDCB36" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="beyond-band beyond-band-2">
+        <div class="container beyond-band-inner beyond-band-spaced">
+          <div class="beyond-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#344499" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <div class="beyond-copy">
+            <h3>Full-Time Absorption (Scale Your In-House Team)</h3>
+            <p>Don't stay dependent on external agencies. Seamlessly absorb our project developers or designers as interns or full-time team members to lead your tech from within.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="beyond-band beyond-band-3">
+        <div class="container beyond-band-inner beyond-band-spaced">
+          <div class="beyond-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" stroke="#344499" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <div class="beyond-copy">
+            <h3>Long-Term Support &amp; Maintenance</h3>
+            <p>Enjoy peace of mind with extendable maintenance contracts that keep your custom databases, workflows, and apps secure year after year.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Split Delivery Approach (No PRD jargon, organic timeline) -->
+    <section class="section approach-section" id="approach">
+      <div class="approach-blob" aria-hidden="true"></div>
+      <div class="container approach-layout">
+        <div class="approach-sticky">
+          <p class="section-eyebrow">HOW WE DELIVER</p>
+          <h2 class="section-title">Technology Built Around Clarity, Speed &amp; Ownership</h2>
+          <p class="section-desc">
+            We combine senior technical architecture with dedicated product engineering squads—delivering dependable software with clean documentation and zero vendor lock-in.
+          </p>
+          <div class="approach-pill-row">
+            <span class="shape-pill">Clear Blueprints</span>
+            <span class="shape-pill">Zero Vendor Lock-In</span>
+            <span class="shape-pill">Scalable UX</span>
+          </div>
+        </div>
+
+        <ol class="timeline-list">
+          <li class="timeline-item">
+            <div class="timeline-node">01</div>
+            <div class="timeline-body">
+              <h3>Discovery &amp; Product Blueprint</h3>
+              <p>We audit existing systems, map real user workflows, and define clear scope, milestones, and technical specifications before writing code.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-node">02</div>
+            <div class="timeline-body">
+              <h3>Architecture &amp; Stack Planning</h3>
+              <p>We select maintainable open-source, cloud, and AI/ML components that align with your budget, performance targets, and ownership goals.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-node">03</div>
+            <div class="timeline-body">
+              <h3>Iterative Engineering &amp; Design</h3>
+              <p>Weekly demos, clean codebases, and responsive interfaces shaped around accessibility, speed, and real-world usability.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-node">04</div>
+            <div class="timeline-body">
+              <h3>Deployment, Support or Absorption</h3>
+              <p>Launch with confidence—then choose ongoing maintenance SLAs or bring the engineers who built your product onto your in-house team.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+          <h2 class="section-title">Everything You Need to Know Before We Start</h2>
+          <p class="section-desc">
+            Clear answers about how we scope projects, protect your code ownership, and support your team after launch.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open">
+            <button class="faq-question" aria-expanded="true">
+              <span>What types of organizations do you work with?</span>
+              <span class="faq-toggle" aria-hidden="true">−</span>
+            </button>
+            <div class="faq-answer">
+              <p>We work with startups, SMBs, MSMEs, NGOs, non-profits, agencies, individual clients, and institutions—delivering custom web and mobile platforms, e-commerce systems, automation workflows, and brand/social campaigns tailored to each stage of growth.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>How is The Barabari Collective different from a standard dev agency?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>We act as a co-development studio rather than a transactional vendor. Alongside delivering production software, design, and AI systems, we give you the option to absorb our project developers or designers into your in-house team once the product stabilizes.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>What happens after our tech project is launched?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>You have two clear paths: either extend with a structured Support &amp; Maintenance contract for ongoing security updates and feature iterations, or absorb the project developers and designers full-time so your organization owns its tech internally.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can we start with IT consulting or a technical audit before building?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Many clients begin with a technical assessment and discovery sprint where we evaluate existing systems, recommend the right tech stack, and map out milestones and costs before committing to full engineering.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>Do we own 100% of our source code and design assets?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Completely. All custom code, open-source configurations, databases, and design files belong to you with full documentation and zero proprietary lock-in.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-wave-top" aria-hidden="true">
+        <svg viewBox="0 0 1440 56" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1120,62 640,4 0,44 Z" fill="#FFFFFF" />
+        </svg>
+      </div>
+      <div class="container contact-box">
+        <div class="contact-copy">
+          <p class="hero-eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            LET'S BUILD TOGETHER
+          </p>
+          <h2>Ready to build something that lasts?</h2>
+          <p>Share where you are in your roadmap—from early technical consulting to full-scale product engineering—and we'll respond within one business day.</p>
+        </div>
+
+        <form class="contact-form" id="inlineContactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="inlineName">Your Name</label>
+              <input type="text" id="inlineName" name="name" placeholder="Aarav Mehta" required />
+            </div>
+            <div class="form-group">
+              <label for="inlineEmail">Work Email</label>
+              <input type="email" id="inlineEmail" name="email" placeholder="aarav@company.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="inlineFocus">Service Needed</label>
+            <select id="inlineFocus" name="focus">
+              <option value="Web Development">Web Development</option>
+              <option value="Mobile App Development">Mobile App Development</option>
+              <option value="Custom Software Development">Custom Software Development</option>
+              <option value="UI/UX Design">UI/UX Design</option>
+              <option value="Web Design">Web Design</option>
+              <option value="Branding">Branding</option>
+              <option value="Social Media & Content Creation">Social Media &amp; Content Creation</option>
+              <option value="IT Consulting">IT Consulting</option>
+              <option value="Cloud Infrastructure">Cloud Infrastructure</option>
+              <option value="Automation & Integration">Automation &amp; Integration</option>
+              <option value="E-Commerce Solutions">E-Commerce Solutions</option>
+              <option value="Open Source Development">Open Source Development</option>
+              <option value="Support & Maintenance">Support &amp; Maintenance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="inlineMessage">Project Brief</label>
+            <textarea id="inlineMessage" name="message" rows="3" placeholder="Share your goals, timeline, or technical challenges..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-yellow btn-full">
+            Send project inquiry <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-status" id="inlineFormStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer styled after barabaricollective.org -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand-col">
+        <a href="#home" class="footer-brand">
+          <img src="assets/logo-mark.svg" alt="" width="38" height="38" />
+          <span>The Barabari Collective</span>
+        </a>
+        <p class="footer-tagline">
+          Co-development studio building scalable software, AI/ML systems, and digital brands for startups, businesses, and institutions.
+        </p>
+        <p class="footer-location">Banjara Hills, Hyderabad</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#approach">How We Deliver</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collaborate</h4>
+        <ul class="footer-nav-list">
+          <li><a href="mailto:info@barabaricollective.org">info@barabaricollective.org</a></li>
+          <li><a href="tel:+918639322365">+91 86393 22365</a></li>
+          <li><a href="https://barabaricollective.org" target="_blank" rel="noopener noreferrer">barabaricollective.org ↗</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/company/the-barabari-collective/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn ↗</a>
+          <a href="https://x.com/BarabariOrg" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">X / Twitter ↗</a>
+        </div>
+        <button class="btn btn-yellow btn-sm footer-cta-btn js-open-project-modal">
+          Discuss a project ↗
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 The Barabari Collective. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Discuss a Project Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <p class="section-eyebrow">DISCUSS A PROJECT</p>
+      <h2 id="modalTitle">Start a Co-Development Conversation</h2>
+      <p class="modal-subtitle">Share a few details and our engineering leads will schedule a discovery call.</p>
+      <form class="contact-form modal-form" id="modalContactForm" novalidate>
+        <div class="form-group">
+          <label for="modalName">Your Name</label>
+          <input type="text" id="modalName" name="name" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="modalEmail">Work Email</label>
+          <input type="email" id="modalEmail" name="email" placeholder="you@company.com" required />
+        </div>
+        <div class="form-group">
+          <label for="modalMessage">What are we building?</label>
+          <textarea id="modalMessage" name="message" rows="3" placeholder="Briefly describe your product, goals, or timeline..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Request Discovery Call <span aria-hidden="true">↗</span>
+        </button>
+        <p class="form-status" id="modalFormStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Service / Project Detail Modal -->
+  <div class="modal-backdrop" id="serviceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+    <div class="modal-card service-modal-card">
+      <button class="modal-close" id="closeServiceModalBtn" aria-label="Close details">&times;</button>
+      <p class="section-eyebrow" id="serviceModalCategory">OVERVIEW</p>
+      <h2 id="serviceModalTitle">Title</h2>
+      <p class="modal-subtitle" id="serviceModalDesc"></p>
+      <ul class="service-modal-list" id="serviceModalDeliverables"></ul>
+      <button class="btn btn-yellow btn-full" id="serviceModalCta">
+        Build something similar <span aria-hidden="true">↗</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

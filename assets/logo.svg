@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="44" height="44" aria-label="The Barabari Collective logo">
+  <!-- Left blue polygon -->
+  <polygon points="32,2 6,16 6,48 32,62" fill="#2C368B"/>
+  <!-- Right yellow polygon -->
+  <polygon points="32,2 58,16 58,48 32,62" fill="#FFD426"/>
+  <!-- White 'B' on left -->
+  <text x="19" y="42" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', Arial, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">B</text>
+  <!-- Blue Devanagari 'ब' on right -->
+  <text x="45" y="42" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Nirmala UI', Arial, sans-serif" font-weight="700" font-size="26" fill="#2C368B">ब</text>
+</svg>
